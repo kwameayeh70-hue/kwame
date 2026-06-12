@@ -1,0 +1,6 @@
+{
+  "name": "Smart Community Tech & Security Hubs Presentation",
+  "description": "An interactive slide presentation summarizing the key findings of the Upper West Akim District Assembly Digital Transformation Initiative, featuring structured financial breakdowns, implementation roadmaps, and technical layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
